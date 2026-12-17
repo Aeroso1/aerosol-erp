@@ -5,9 +5,9 @@ checklists, contacts, notes, water tracking and time-since trackers in one
 window, backed by one SQLite database on your Mac. No account, no subscription
 and no cloud service. Two-way Apple Calendar sync is the only network feature.
 
-**Current release: 0.3 (build 0.3.0)** · macOS 12 or newer · Apple Silicon (M-series)
+**Current release: 0.4 (build 0.4.0)** · macOS 12 or newer · Apple Silicon (M-series)
 
-> 0.3 is still an early release. Back up your data (section 8) before you rely on it.
+> 0.4 is still an early release. Back up your data (section 8) before you rely on it.
 > Coming from 0.2? See section 9: the app upgrades your data on first launch and
 > saves a backup first.
 
@@ -15,7 +15,7 @@ This repository contains **downloads only** — no source code.
 
 ## Download
 
-**[Download Aerosol ERP 0.3.0 for Apple Silicon (.zip)](https://github.com/Aeroso1/aerosol-erp/releases/latest/download/Aerosol-ERP-0.3.0-macos-arm64.zip)**
+**[Download Aerosol ERP 0.4.0 for Apple Silicon (.zip)](https://github.com/Aeroso1/aerosol-erp/releases/latest/download/Aerosol-ERP-0.4.0-macos-arm64.zip)**
 · [all releases](https://github.com/Aeroso1/aerosol-erp/releases)
 
 > Use the download link above or the **Releases** page. The green
