@@ -25,7 +25,9 @@ This repository contains **downloads only** — no source code.
 
 1. Download the newest release from **[Releases](https://github.com/Aeroso1/aerosol-erp/releases)**.
 2. Verify it (section 3), unzip, and drag the app into **Applications**.
-3. Right-click the app → **Open** → **Open**.
+3. Open the app once, choose **Done** in the warning, then allow it (section 5):
+   on macOS 15 and newer in System Settings → **Privacy & Security** →
+   **Open Anyway**; on macOS 12–14 with right-click → **Open** → **Open**.
 
 That is the whole setup. The app creates its database on first launch.
 
@@ -70,6 +72,17 @@ If it says `FAILED`, delete the zip and download it again.
 
 macOS blocks apps that are not notarized by Apple. This build is ad-hoc signed,
 so the first launch needs one extra step:
+
+**macOS 15 Sequoia and newer** (Apple removed the right-click shortcut):
+
+1. Double-click **Aerosol ERP** in **Applications**. macOS says it could not
+   verify the app; click **Done**.
+2. Open **System Settings → Privacy & Security** and scroll down to
+   **Security**.
+3. Click **Open Anyway** next to "Aerosol ERP was blocked…", then confirm
+   with your Mac password (or Touch ID) and click **Open**.
+
+**macOS 12 to 14:**
 
 1. Open **Applications** in Finder.
 2. **Right-click** (or Control-click) **Aerosol ERP** and choose **Open**.
@@ -145,7 +158,7 @@ it automatically and writes a backup first.
 
 | Symptom | What to do |
 |---|---|
-| "Apple could not verify…" | Right-click the app → **Open** → **Open** (section 5) |
+| "Apple could not verify…" | macOS 15+: System Settings → Privacy & Security → **Open Anyway**; macOS 12–14: right-click → **Open** (section 5) |
 | "…is damaged and can't be opened" | Check the checksum, then run the `xattr` command in section 5 |
 | Nothing opens, or no second window | Only one copy can run. Quit any other Aerosol ERP process, then reopen |
 | App will not start after an update | Restore the newest backup (section 8) |
